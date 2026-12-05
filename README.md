@@ -428,6 +428,7 @@ Opening a comment does not show by itself that the feedback was used; in Redo, t
 - **Decisions:**
   1. **Accepted** Auto Layout on cards and lists, so rows adapt to long criterion names instead of cutting the text.
   2. **Accepted** keeping every gap and padding on our spacing tokens (4–32 px) and the 20 px screen margins, so all 20 screens follow the design system.
+  3. **Corrected** the resizing of some cards: Claude left them with a fixed width or "Hug contents", so they did not stretch to the 20 px screen margins. The designer set them to "Fill container" so every card keeps the same width across the 20 screens.
 
 ---
 
