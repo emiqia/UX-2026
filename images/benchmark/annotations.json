@@ -1,0 +1,146 @@
+{
+  "moodle": {
+    "title": "Moodle",
+    "subtitle": "Direct competitor - assignment feedback",
+    "src": "images/benchmark/raw/moodle.png",
+    "out": "images/benchmark/moodle.png",
+    "blur": [],
+    "notes": [
+      {
+        "x": 0.968,
+        "y": 0.225,
+        "sign": "+",
+        "text": "The rubric is shown on the assignment page before grading, so the student can see what will be evaluated (B1)."
+      },
+      {
+        "x": 0.608,
+        "y": 0.82,
+        "sign": "+",
+        "text": "The achieved level of each criterion is highlighted in the grade breakdown (B2)."
+      },
+      {
+        "x": 0.968,
+        "y": 0.918,
+        "sign": "+",
+        "text": "Each criterion has a space for a remark, but it is free text that the teacher may leave empty (B2)."
+      },
+      {
+        "x": 0.467,
+        "y": 0.476,
+        "sign": "-",
+        "text": "The grade appears alone: no course average, highest or lowest (B3)."
+      },
+      {
+        "x": 0.596,
+        "y": 0.589,
+        "sign": "-",
+        "text": "No way to ask about one criterion from this page; queries leave the platform (B5)."
+      }
+    ]
+  },
+  "canvas": {
+    "title": "Canvas LMS",
+    "subtitle": "Direct competitor - rubric, student view",
+    "src": "images/benchmark/raw/canvas.png",
+    "out": "images/benchmark/canvas.png",
+    "blur": [],
+    "notes": [
+      {
+        "x": 0.51,
+        "y": 0.56,
+        "sign": "+",
+        "text": "The achieved level is marked in each criterion, with a color that separates full and partial marks (B2)."
+      },
+      {
+        "x": 0.835,
+        "y": 0.517,
+        "sign": "+",
+        "text": "Points per criterion and total points are visible next to the rubric (B2)."
+      },
+      {
+        "x": 0.655,
+        "y": 0.127,
+        "sign": "-",
+        "text": "No course average, highest or lowest next to the result in this view (B3)."
+      },
+      {
+        "x": 0.035,
+        "y": 0.51,
+        "sign": "-",
+        "text": "No comment explains why Grammar lost points, and the student cannot ask about that criterion from here (B2, B5)."
+      }
+    ]
+  },
+  "classroom": {
+    "title": "Google Classroom",
+    "subtitle": "Direct competitor - rubric grading panel (official docs)",
+    "src": "images/benchmark/raw/classroom.png",
+    "out": "images/benchmark/classroom.png",
+    "blur": [],
+    "notes": [
+      {
+        "x": 0.686,
+        "y": 0.509,
+        "sign": "+",
+        "text": "Each criterion shows the selected level as a bar, with its points (B2)."
+      },
+      {
+        "x": 0.833,
+        "y": 0.426,
+        "sign": "+",
+        "text": "The rubric total is visible at the top of the panel."
+      },
+      {
+        "x": 0.513,
+        "y": 0.426,
+        "sign": "-",
+        "text": "No course average, highest or lowest next to the score (B3)."
+      },
+      {
+        "x": 0.843,
+        "y": 0.906,
+        "sign": "-",
+        "text": "Written feedback is one general private comment, apart from each criterion; a question cannot be anchored to a criterion (B2, B5)."
+      }
+    ]
+  },
+  "intranet": {
+    "title": "Intranet UFRO",
+    "subtitle": "Baseline - one course, own record",
+    "src": "images/benchmark/raw/intranet.png",
+    "out": "images/benchmark/intranet.png",
+    "blur": [],
+    "notes": [
+      {
+        "x": 0.55,
+        "y": 0.321,
+        "sign": "+",
+        "text": "All assessments of the course are listed with date and weight (T1)."
+      },
+      {
+        "x": 0.782,
+        "y": 0.686,
+        "sign": "-",
+        "text": "Each assessment is only a number: no rubric, no criteria and no comment (B1, B2)."
+      },
+      {
+        "x": 0.953,
+        "y": 0.521,
+        "sign": "-",
+        "text": "The 'Doc.' column is empty: the corrected test is not attached (B2)."
+      },
+      {
+        "x": 0.817,
+        "y": 0.989,
+        "sign": "-",
+        "text": "Only the student's averages: no course average, highest or lowest (B3)."
+      },
+      {
+        "x": 0.894,
+        "y": 0.229,
+        "sign": "-",
+        "text": "No channel to ask about a grade (B5)."
+      }
+    ]
+  }
+}

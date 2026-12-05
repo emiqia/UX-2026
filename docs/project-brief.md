@@ -20,10 +20,10 @@ Feedback on assessments reaches students as a grade plus comments scattered acro
 
 Redo is a mobile app with a student side and a teacher side.
 
-- **Student:** calendar of assessments; published rubric of upcoming assessments; result detail with points per criterion, or incorrect questions with the correct answer and a final teacher comment; course average, highest and lowest; progress over time with the biggest error; and a structured message to the teacher about a specific criterion or question. The student only views and asks; nothing has to be uploaded.
+- **Student:** calendar of assessments; published rubric of upcoming assessments, with the previous result per criterion; result detail with points per criterion, or incorrect questions with the correct answer and a final teacher comment; one concrete action per weak criterion for the next submission; course average, highest and lowest; progress over time with the biggest error; and a structured message to the teacher about a specific criterion or question, with its state. The student only views and asks; nothing has to be uploaded.
 - **Teacher:** schedule assessments; publish a rubric (criteria and weights, or a file) or a test; review tests with a correct-answers sheet and a final comment; answer student queries, with the option to adjust the score once.
 
-The prototype is set in a single institutional environment (UFRO). The 15 HD screens are in [Figma](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv) and listed in the [README](../README.md).
+The prototype is set in a single institutional environment (UFRO). The 20 HD screens (15 for the three flows and 5 supporting screens) are in [Figma](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv) and listed in the [README](../README.md).
 
 ## Research Summary
 
@@ -48,14 +48,14 @@ The three personas are set in Temuco. Their differences inform needs; the protot
 
 ## Scope
 
-The scope is everything built in the 15 screens:
+The scope is everything built in the 20 screens:
 
-- **Core flow:** the teacher publishes a rubric or test; the student prepares with it and later understands the result (HD-04 to HD-08, HD-12 to HD-14).
-- **Secondary flow 1:** the student queries a correction and the teacher answers (HD-09, HD-15).
+- **Core flow:** the teacher publishes a rubric or test; the student prepares with it, later understands the result and knows what to do differently in the next submission (HD-04 to HD-08, HD-12 to HD-14). Teacher screens are not an additional flow: they produce the content the student consumes in the same loop.
+- **Secondary flow 1:** the student queries a correction and the teacher answers (HD-09, HD-11b, HD-12b, HD-15).
 - **Secondary flow 2:** the student follows progress (HD-10).
-- **Supporting:** welcome, sign in, profile choice and student profile (HD-01 to HD-03, HD-11).
+- **Supporting:** welcome, sign in, password recovery, profile choice, news, search and student profile (HD-01 to HD-03, HD-02b, HD-04b, HD-04c, HD-11).
 
-**Out of scope:** evidence upload and action cards, integration with the intranet or Moodle, free chat, final-grade calculator, automated grading with AI, and multi-institution synchronization.
+**Out of scope:** evidence upload by the student, integration with the intranet or Moodle, free chat, final-grade calculator, full teacher profile, and multi-institution synchronization. AI features are deferred to Milestone 2, where the AI layer is designed, justified from the personas and the CJM, and audited; automated grading itself stays out, because the grade remains the teacher's decision.
 
 ## Constraints and Open Questions
 
@@ -67,6 +67,6 @@ The scope is everything built in the 15 screens:
 
 ## Artifacts and Status
 
-User research, personas, Value Proposition Canvas, benchmarking, Customer Journey Map, scope and UX elements, and the HD prototype are complete for Milestone 1. Paper low-fi digitization, the AI Usage Log and the presentation are being prepared by the team. Usability testing is planned for Milestone 2.
+User research, personas, Value Proposition Canvas, benchmarking (with annotated captures), Customer Journey Map, scope and UX elements, paper low-fi sketches with their evolution to HD, and the clickable HD prototype are complete for Milestone 1. Usability testing is planned for Milestone 2.
 
 See the [README](../README.md) for the full list of deliverables.
