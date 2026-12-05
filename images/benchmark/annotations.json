@@ -1,7 +1,7 @@
 {
   "moodle": {
     "title": "Moodle",
-    "subtitle": "Direct competitor - assignment feedback",
+    "subtitle": "Direct competitor - feedback page (public guide)",
     "src": "images/benchmark/raw/moodle.png",
     "out": "images/benchmark/moodle.png",
     "blur": [],
@@ -40,7 +40,7 @@
   },
   "canvas": {
     "title": "Canvas LMS",
-    "subtitle": "Direct competitor - rubric, student view",
+    "subtitle": "Direct competitor - student view (official guide)",
     "src": "images/benchmark/raw/canvas.png",
     "out": "images/benchmark/canvas.png",
     "blur": [],
