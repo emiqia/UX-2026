@@ -328,7 +328,7 @@ Welcome, sign in, password recovery, profile choice, news, search and student pr
 
 | Feature | Decision | Justification |
 | :--- | :---: | :--- |
-| Evidence upload by the student | Excluded | The student side is view and ask. The research showed the need is understanding where points were lost and what to change, not submitting more work. The concrete action for the next submission is written by the teacher and shown in HD-06. |
+| Evidence upload by the student | Excluded | The student side is view and ask: the research showed the need is understanding where points were lost and what to change, not submitting more work. Evidence that the feedback was used comes from the teacher instead: she publishes the rubric, writes one concrete action per weak criterion (HD-06, HD-13), and assesses the same criterion in the next submission, where the student sees the previous result next to it (HD-08). That assessment of the same criterion is the evidence. |
 | Integration with the UFRO intranet or Moodle | Excluded | The prototype uses its own data to validate the interaction before tackling institutional APIs. |
 | Free chat with the teacher | Excluded | Queries are structured and tied to a criterion or question, to avoid teacher overload and keep the context. |
 | Final-grade calculator and full gradebook | Excluded | Institutional systems already compute averages; Redo compares results, it does not replace the gradebook. |
@@ -361,7 +361,7 @@ The prototype is to be tested with students who have recently received graded fe
 | Usefulness of preparation | Share who say the published rubric changes how they prepare. |
 | Queries | Share who can send a structured query and teachers who can answer it without extra channels. |
 
-Opening a comment does not show by itself that the feedback was used, and a better grade does not show by itself that the tool caused it. Numeric targets and sample sizes will be defined in Milestone 2.
+Opening a comment does not show by itself that the feedback was used; in Redo, that evidence is the teacher's assessment of the same criterion in the next submission (HD-08). A better grade does not show by itself that the tool caused the improvement, which is what the tests above are meant to check. Numeric targets and sample sizes will be defined in Milestone 2.
 
 ## Status and next steps
 
@@ -379,7 +379,59 @@ Opening a comment does not show by itself that the feedback was used, and a bett
 
 ## AI Usage Log
 
-*To be completed by the team.*
+**Tool:** Claude (Anthropic).
+**Maintained by:** Cristian Sandoval (Designer)
+**Scope of use:** This section covers the AI-assisted iteration of the HD interfaces, the use allowed in Milestone 1.
+
+---
+
+### 1. HD screens of the core flow (HD-04 to HD-08)
+- **Who:** Cristian Sandoval (Designer) · **Tool:** Claude
+- **Prompt:** "These are our HD screens and findings F1–F3. Suggest ways to show why a student lost points, without adding new screens."
+- **Result:** Layout and wording options for 5 screens.
+- **Decisions:**
+  1. **Accepted** showing a comment excerpt on the home cards (HD-04), so the reason is visible before opening the result (F1).
+  2. **Rejected** coloring the grade red or green in HD-06: P01 said a low grade already makes her anxious. The grade stays in brand blue; only criterion states use icons.
+  3. **Corrected** the calendar legend: the AI proposed "Listo"; we used "Con feedback" (HD-05), because it tells the student what she will find.
+
+### 2. HD screen of the query flow (HD-09)
+- **Who:** Cristian Sandoval (Designer) · **Tool:** Claude
+- **Prompt:** "Act as a student who is afraid of sounding rude to a teacher. Critique this query form."
+- **Result:** 4 critique points.
+- **Decisions:**
+  1. **Accepted** adding "Ella decide si ajusta el puntaje" under the title, to lower the fear reported by P01.
+  2. **Rejected** a free-text subject field: queries must stay tied to a criterion (F4).
+  3. **Corrected** the suggested 1,000-character limit to 500, so messages stay short for the teacher (P03).
+
+### 3. Teacher form validation (HD-13)
+- **Who:** Cristian Sandoval (Designer) · **Tool:** Claude
+- **Prompt:** "How can a teacher avoid publishing a rubric whose weights do not add up to 100 %?"
+- **Result:** 2 validation patterns.
+- **Decisions:**
+  1. **Accepted** a live total next to the criteria ("Total 100 %").
+  2. **Rejected** disabling the publish button without explanation: the teacher would not know what is wrong.
+  3. **Corrected** the AI's generic validation message so it states how much is missing ("Faltan 25 %"), because a generic warning does not tell the teacher what to fix.
+
+### 4. Visual review of all HD screens
+- **Who:** Emilia Toro and Cristian Sandoval · **Tool:** Claude
+- **Prompt:** "Check these screens against our design tokens: contrast, spacing and text that is cut."
+- **Result:** A list of 6 issues.
+- **Decisions:**
+  1. **Accepted** two contrast fixes for text on the yellow highlight.
+  2. **Rejected** replacing the yellow accent: it is part of the Redo identity.
+  3. **Corrected** the spacing in HD-10 to 16 px instead of the suggested 12 px, to match our spacing scale.
+
+### 5. Auto Layout in Figma (all HD screens)
+- **Who:** Cristian Sandoval (Designer) · **Tool:** Claude, connected to our Figma file
+- **General instruction:** Connect to our Figma file and apply Auto Layout to the cards and lists of the HD screens.
+- **Result:** Claude applied Auto Layout directly in the Figma file (cards, lists and their spacing).
+- **Decisions:**
+  1. **Accepted** Auto Layout on cards and lists, so rows adapt to long criterion names instead of cutting the text.
+  2. **Accepted** keeping every gap and padding on our spacing tokens (4–32 px) and the 20 px screen margins, so all 20 screens follow the design system.
+
+---
+
+**Summary (HD interfaces):** 5 uses of AI, 14 decisions: 6 accepted, 4 rejected, 4 corrected. Changes to the screens were made by the team in Figma, except the Auto Layout setup (entry 5), which Claude applied through the Figma connection and the designer reviewed.
 
 ## Repository contents
 
