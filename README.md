@@ -31,9 +31,36 @@ Design an experience that connects **upcoming assessment → published rubric �
 
 The [project brief](docs/project-brief.md) develops the problem, the research findings, the scope and the questions to validate.
 
+## Milestone 2: human-AI layer
+
+In Milestone 2 we extend Redo with **one AI feature, the Plan de mejora**: on a graded result, Redo turns the rubric scores and the teacher's comment into at most three concrete actions for the next submission. Each action shows the criterion and the evidence it comes from, and the student can ask why, remove it or ignore the plan. The AI never grades, never writes to the teacher and never changes data.
+
+| Deliverable | Document |
+| :--- | :--- |
+| AI feature, justified from the UX personas and the CJM | [ai-feature.md](docs/milestone-2/ai-feature.md) |
+| Self-audit with the 18 Guidelines for Human-AI Interaction (Amershi et al.) | [hai-guidelines-audit.md](docs/milestone-2/hai-guidelines-audit.md) |
+| Error and uncertainty matrix, with screens | [error-and-uncertainty.md](docs/milestone-2/error-and-uncertainty.md) |
+| Autonomy contract | [autonomy-contract.md](docs/milestone-2/autonomy-contract.md) |
+| Heuristic evaluation results and corrections | [heuristic-evaluation.md](docs/milestone-2/heuristic-evaluation.md) |
+| Accessibility review (WCAG 2.1 AA) | [accessibility-review.md](docs/milestone-2/accessibility-review.md) |
+| Evaluation plan for the AI behavior (Wizard of Oz) | [wizard-of-oz-plan.md](docs/milestone-2/wizard-of-oz-plan.md) |
+| AI Usage Log, updated | [AI Usage Log](#ai-usage-log) |
+
+### Changes after the Milestone 1 feedback
+
+The feedback we received on Milestone 1 was the cross heuristic evaluation by Group 7. All 13 problems they found were corrected in Figma, and four screens were added to solve them (HD-09b, HD-11c, HD-12c, HD-15b). The full list, with the ratings and each correction, is in [heuristic-evaluation.md](docs/milestone-2/heuristic-evaluation.md).
+
+| Area | Change |
+| :--- | :--- |
+| Teacher rubric (HD-13) | Weights that do not add up block publishing and say how much is missing. |
+| Queries (HD-09b, HD-11b, HD-11c, HD-12b, HD-15b) | Confirmation after sending, answered queries can be opened, "Pendientes" shows only pending queries, and a score adjustment shows the old and new score. |
+| Navigation (HD-11, HD-12, HD-12c) | Teacher profile with sign out, sign out on the student profile, one less way to reach queries from the teacher home. |
+| Dates and labels (HD-05, HD-06, HD-12) | Month shown in every date, time left in the teacher agenda, "lograste 50 %" instead of "50 %". |
+| Profile choice (HD-03) | Both profile options use the same border. |
+
 ## High-fidelity screens
 
-The prototype has **20 screens** (390 × 844 px, mobile): the 15 screens of the three flows and 5 supporting screens added during the Milestone 1 review so that every visible control leads somewhere. It uses one design system (Plus Jakarta Sans; cobalt blue, warm off-white, ink, yellow and coral accents) and is fully clickable. The interface is in Spanish; the documentation is in English.
+The prototype has **33 screens** (390 px wide, mobile): the 15 screens of the three flows, 5 supporting screens added during the Milestone 1 review so that every visible control leads somewhere, 4 screens added in Milestone 2 to correct the heuristic evaluation, and 9 screens of the AI layer (plus a version of the teacher's rubric screen with the AI switch). It uses one design system (Plus Jakarta Sans; cobalt blue, warm off-white, ink, yellow and coral accents) and is fully clickable. The interface is in Spanish; the documentation is in English.
 
 | ID | Screen (Figma name) | Actor | Purpose |
 | :-: | :--- | :--- | :--- |
@@ -57,8 +84,14 @@ The prototype has **20 screens** (390 × 844 px, mobile): the 15 screens of the 
 | HD-13 | [Nueva evaluación y rúbrica](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=27-618) | Teacher | Schedule an assessment; publish a rubric (criteria and weights, or file) or a test. |
 | HD-14 | [Revisión de prueba](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=27-705) | Teacher | Review a test with a correct-answers sheet and a final comment. |
 | HD-15 | [Consulta de un estudiante](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=27-838) | Teacher | Answer a student's query; the score can be adjusted once. |
+| HD-09b | [Consulta enviada](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=168-898) | Student | Confirmation after sending a query, with the query listed as pending. *(Milestone 2)* |
+| HD-11c | [Consulta respondida](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=168-992) | Student | The student's message, the teacher's answer, the date and the result of an answered query. *(Milestone 2)* |
+| HD-12c | [Docente: perfil](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=168-1166) | Teacher | Courses the teacher manages, switch to the student profile and sign out. *(Milestone 2)* |
+| HD-15b | [Docente: puntaje ajustado](https://www.figma.com/design/cwB8ZiCmUKTIgNYHercjWv?node-id=168-1093) | Teacher | Confirmation of a score adjustment, with the old and new score. *(Milestone 2)* |
 
-The student navigates with a four-tab bar (Inicio, Evaluaciones, Progreso, Perfil) and the teacher with a three-tab bar (Agenda, Mensajes, Perfil). The teacher "Perfil" tab returns to the profile choice (HD-03).
+**AI layer (Milestone 2).** The screens of the Plan de mejora are described in [ai-feature.md](docs/milestone-2/ai-feature.md#3-screens): HD-06 v2 (result with the plan entry), HD-16 (the plan), HD-16a (why this suggestion), HD-16b (report a suggestion), HD-16c (suggestion removed), HD-16d (plan with little information), HD-16e (plan could not be generated), HD-16f (permission for reminders), HD-16g (plan updated after a score change) and HD-13 v2 (teacher switch for the plan).
+
+The student navigates with a four-tab bar (Inicio, Evaluaciones, Progreso, Perfil) and the teacher with a three-tab bar (Agenda, Mensajes, Perfil). Since Milestone 2, the teacher "Perfil" tab opens the teacher profile (HD-12c).
 
 ### Gallery
 
@@ -69,6 +102,14 @@ The student navigates with a four-tab bar (Inicio, Evaluaciones, Progreso, Perfi
 <tr><td align="center" valign="top"><img src="images/hd/9%20Docente_%20agenda.png" width="170" alt="HD-12 Docente: agenda"><br><sub>HD-12 Docente: agenda</sub></td><td align="center" valign="top"><img src="images/hd/9b%20Docente_%20mensajes.png" width="170" alt="HD-12b Docente: mensajes"><br><sub>HD-12b Docente: mensajes</sub></td><td align="center" valign="top"><img src="images/hd/10%20Docente_%20nueva%20evaluaci%C3%B3n%20y%20r%C3%BAbrica.png" width="170" alt="HD-13 Nueva evaluación"><br><sub>HD-13 Nueva evaluación</sub></td><td align="center" valign="top"><img src="images/hd/11%20Docente_%20revisi%C3%B3n%20de%20prueba.png" width="170" alt="HD-14 Revisión de prueba"><br><sub>HD-14 Revisión de prueba</sub></td><td align="center" valign="top"><img src="images/hd/12%20Docente_%20consulta%20de%20un%20estudiante.png" width="170" alt="HD-15 Consulta de un estudiante"><br><sub>HD-15 Consulta de un estudiante</sub></td></tr>
 </table>
 
+**Milestone 2 screens** (heuristic corrections and AI layer):
+
+<table>
+<tr><td align="center" valign="top"><img src="images/hd/6b%20Consulta%20enviada.png" width="170" alt="HD-09b Consulta enviada"><br><sub>HD-09b Consulta enviada</sub></td><td align="center" valign="top"><img src="images/hd/8c%20Consulta%20respondida.png" width="170" alt="HD-11c Consulta respondida"><br><sub>HD-11c Consulta respondida</sub></td><td align="center" valign="top"><img src="images/hd/13%20Docente_%20perfil.png" width="170" alt="HD-12c Docente: perfil"><br><sub>HD-12c Docente: perfil</sub></td><td align="center" valign="top"><img src="images/hd/12b%20Docente_%20puntaje%20ajustado.png" width="170" alt="HD-15b Puntaje ajustado"><br><sub>HD-15b Puntaje ajustado</sub></td><td align="center" valign="top"><img src="images/hd/1b%20Novedades.png" width="170" alt="HD-04b Novedades (aviso IA)"><br><sub>HD-04b Novedades (aviso IA)</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/hd/14%20Detalle%20con%20plan%20de%20mejora.png" width="170" alt="HD-06 v2 Detalle con plan"><br><sub>HD-06 v2 Detalle con plan</sub></td><td align="center" valign="top"><img src="images/hd/14b%20Plan%20de%20mejora%20%28IA%29.png" width="170" alt="HD-16 Plan de mejora"><br><sub>HD-16 Plan de mejora</sub></td><td align="center" valign="top"><img src="images/hd/14c%20Por%20qu%C3%A9%20esta%20sugerencia.png" width="170" alt="HD-16a ¿Por qué?"><br><sub>HD-16a ¿Por qué?</sub></td><td align="center" valign="top"><img src="images/hd/14d%20Reportar%20una%20sugerencia.png" width="170" alt="HD-16b Reportar"><br><sub>HD-16b Reportar</sub></td><td align="center" valign="top"><img src="images/hd/14e%20Sugerencia%20quitada.png" width="170" alt="HD-16c Sugerencia quitada"><br><sub>HD-16c Sugerencia quitada</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/hd/14f%20Plan%20con%20poca%20informaci%C3%B3n.png" width="170" alt="HD-16d Poca información"><br><sub>HD-16d Poca información</sub></td><td align="center" valign="top"><img src="images/hd/14g%20No%20pudimos%20generar%20el%20plan.png" width="170" alt="HD-16e Error al generar"><br><sub>HD-16e Error al generar</sub></td><td align="center" valign="top"><img src="images/hd/14h%20Permiso%20para%20recordatorios.png" width="170" alt="HD-16f Permiso recordatorios"><br><sub>HD-16f Permiso recordatorios</sub></td><td align="center" valign="top"><img src="images/hd/14i%20Plan%20actualizado.png" width="170" alt="HD-16g Plan actualizado"><br><sub>HD-16g Plan actualizado</sub></td><td align="center" valign="top"><img src="images/hd/10b%20Publicar%20evaluaci%C3%B3n%20con%20plan%20de%20mejora.png" width="170" alt="HD-13 v2 Switch del plan"><br><sub>HD-13 v2 Switch del plan</sub></td></tr>
+</table>
+
 ### Design system
 
 All screens are built from one Figma library (page *Sistema de diseño*): color, spacing and radius variables, 13 text styles and reusable components. No screen uses a color or text size outside these tokens.
@@ -76,9 +117,9 @@ All screens are built from one Figma library (page *Sistema de diseño*): color,
 | Group | Tokens |
 | :--- | :--- |
 | **Brand** | `bg/brand` #2F52D6 · `bg/brand-tint` #DCE5FF · `bg/brand-soft` #EEF2FF · `text/brand` #2441AD |
-| **Accents** | `accent/highlight` #F7D26B (title highlight, active tab) · `accent/highlight-soft` #FDF3D0 · `accent/coral` #FF7A59 (incorrect answer, teacher identity) · `accent/coral-soft` #FFE3D9 |
-| **Neutrals** | `bg/app` #FAF8F3 · `bg/surface` #FFFFFF · `bg/subtle` #F3F0E8 · `text/primary` #161B2B · `text/secondary` #5F667B · `border/default` #E7E3D8 · `border/strong` #DADCE4 |
-| **Criterion states** | Achieved `success` #DDF3E7 / #1F7F54 · Partial `warning` #FCEFD2 / #A06308 · Not achieved `danger` #FBE0DD / #B93C34 |
+| **Accents** | `accent/highlight` #F7D26B (title highlight, active tab) · `accent/highlight-soft` #FDF3D0 · `accent/coral` #C94A2C (incorrect answer, teacher identity; #FF7A59 before the accessibility review) · `accent/coral-soft` #FFE3D9 |
+| **Neutrals** | `bg/app` #FAF8F3 · `bg/surface` #FFFFFF · `bg/subtle` #F3F0E8 · `text/primary` #161B2B · `text/secondary` #5F667B · `border/default` #E7E3D8 · `border/strong` #DADCE4 · `border/input` #7D8293 (input fields) |
+| **Criterion states** | Achieved `success` #DDF3E7 / #1D7950 · Partial `warning` #FCEFD2 / #995F07 · Not achieved `danger` #FBE0DD / #B53A32 (text colors darkened in Milestone 2 to reach 4,5:1, see the [accessibility review](docs/milestone-2/accessibility-review.md)) |
 | **Typography** | Plus Jakarta Sans. Title/Large Bold 32 · Title/Medium Bold 24 · Heading/Section Bold 18 · Card/Title Bold 16 · Body Regular/Medium 14 · Button/Label SemiBold 15 · Number/Large Bold 28 · Label/Small 12 · Label/XS 11 (minimum size in the app) |
 | **Spacing and radius** | Spacing 4, 8, 12, 16, 20, 24, 32 px · Radius sm 8, md 12, lg 16, pill 999 · Screen margins 20 px |
 
@@ -92,7 +133,7 @@ All screens are built from one Figma library (page *Sistema de diseño*): color,
 
 ### Navigation flow
 
-Every control visible in the 20 screens leads to a screen; the prototype has 99 connections. Dashed nodes are the supporting screens added in the Milestone 1 review.
+Every visible control leads to a screen. Dashed nodes are the supporting screens added in the Milestone 1 review. The diagram below also includes the screens added in Milestone 2. The image above shows the Milestone 1 flow.
 
 ![Navigation flow of the Redo screens](images/navigation-flow.png)
 
@@ -132,6 +173,23 @@ flowchart TD
     I -.->|query reaches the teacher| P
     N -.->|rubric becomes visible| H
     O -.->|corrected test becomes visible| G
+    I -->|"Enviar mensaje"| I2["HD-09b Consulta enviada"]
+    K2 -->|answered query| K3["HD-11c Consulta respondida"]
+    P -->|"Ajustar puntaje"| P2["HD-15b Docente: puntaje ajustado"]
+    M -->|"Perfil"| M3["HD-12c Docente: perfil"]
+    M3 -->|"Cambiar a perfil estudiante"| D
+    M3 -->|"Cerrar sesión"| B
+    K -->|"Cerrar sesión"| B
+    F -->|"Ver mi plan"| AI["HD-16 Plan de mejora (IA)"]
+    AI -->|"¿Por qué?"| AI1["HD-16a ¿Por qué esta sugerencia?"]
+    AI -->|"No es correcto"| AI2["HD-16b Reportar una sugerencia"]
+    AI2 --> AI3["HD-16c Sugerencia quitada"]
+    AI -->|"Agregar recordatorios"| AI6["HD-16f Permiso para recordatorios"]
+    AI6 --> E
+    AI -->|"Preguntar a la docente"| I
+    F -.->|no teacher comment| AI4["HD-16d Plan con poca información"]
+    F -.->|generation failed| AI5["HD-16e No pudimos generar el plan"]
+    P2 -.->|score adjusted| AI7["HD-16g Plan actualizado"]
 ```
 
 ## UX Elements Architecture (Jesse James Garrett)
@@ -332,8 +390,8 @@ Welcome, sign in, password recovery, profile choice, news, search and student pr
 | Integration with the UFRO intranet or Moodle | Excluded | The prototype uses its own data to validate the interaction before tackling institutional APIs. |
 | Free chat with the teacher | Excluded | Queries are structured and tied to a criterion or question, to avoid teacher overload and keep the context. |
 | Final-grade calculator and full gradebook | Excluded | Institutional systems already compute averages; Redo compares results, it does not replace the gradebook. |
-| AI features (e.g. automated grading) | Deferred to Milestone 2 | Milestone 1 focuses on the core feedback loop; the AI layer will be designed, justified from the personas and the CJM, and audited in Milestone 2. Automated grading itself stays out: the grade remains the teacher's decision. |
-| Full teacher profile and settings | Excluded | The teacher "Perfil" tab returns to the profile choice (HD-03); account settings do not affect the feedback loop. |
+| AI features | One included in Milestone 2 | The Plan de mejora is designed, justified and audited in [docs/milestone-2](docs/milestone-2/ai-feature.md). Automated grading, an AI tutor chat and AI-written queries stay out: the grade is the teacher's decision and the query must be in the student's own words. |
+| Teacher account settings | Excluded | Since Milestone 2 the teacher has a profile with her courses and sign out (HD-12c). Account settings do not affect the feedback loop. |
 | Multi-institution synchronization | Excluded | The prototype assumes one institutional environment. |
 
 ## Traceability of design decisions
@@ -373,9 +431,12 @@ Opening a comment does not show by itself that the feedback was used; in Redo, t
 | Benchmark annotated captures, clarifications and restrictions | Completed. |
 | Scope and UX elements | Completed (revised in the Milestone 1 review). |
 | Paper low-fi sketches and evolution to HD | Completed. |
-| High-fidelity prototype in Figma (20 screens, clickable) | Completed. |
+| High-fidelity prototype in Figma (33 screens, clickable) | Completed (20 screens in Milestone 1, 13 added in Milestone 2). |
 | AI Usage Log | Completed (see below). |
-| Usability testing | Scheduled for Milestone 2. |
+| Corrections from the heuristic evaluation (13 problems, 4 new screens) | Completed (Milestone 2). |
+| AI feature, HAI self-audit, error matrix and autonomy contract | Completed (Milestone 2). |
+| Accessibility review (WCAG 2.1 AA) and corrections | Completed (Milestone 2). |
+| Evaluation of the AI behavior (Wizard of Oz) | Planned, see [wizard-of-oz-plan.md](docs/milestone-2/wizard-of-oz-plan.md). |
 
 ## AI Usage Log
 
@@ -448,7 +509,15 @@ Opening a comment does not show by itself that the feedback was used; in Redo, t
 │   ├── benchmarking-report.pdf
 │   ├── Benchmarking.pdf
 │   ├── Customer-Journey-Map.pdf
-│   └── scope-and-ux-elements.pdf
+│   ├── scope-and-ux-elements.pdf
+│   └── milestone-2/
+│       ├── ai-feature.md
+│       ├── hai-guidelines-audit.md
+│       ├── error-and-uncertainty.md
+│       ├── autonomy-contract.md
+│       ├── accessibility-review.md
+│       ├── heuristic-evaluation.md
+│       └── wizard-of-oz-plan.md
 ├── ux-personas/                 # 1.png, 2.png, 3.png
 ├── images/
 │   ├── hd/                      # 20 HD screens exported from Figma
